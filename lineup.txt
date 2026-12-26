@@ -1,0 +1,7 @@
+# The board TONIGHT at the entrance of Cheddar Disco reads this file.
+# One line per DJ, written the way you want to read it. Six lines at most, 38 letters each.
+# A line that starts with # is a note for yourself and is not shown.
+# A line that starts with grp_ is the VRChat group the button JOIN OUR GROUP opens.
+# Example of a line:   FRI 22:00  DJ NAME
+TONIGHT  THE HOUSE MIX
+YOUR NAME HERE? ASK THE ADMIN
