@@ -1,35 +1,34 @@
-# cheddar-disco-posters
+# Cheddar Disco: posters
 
-De posters in de VRChat-wereld Cheddar Disco. Wat je hier vervangt, hangt binnen het halfuur in de wereld, zonder upload.
+The live posters of **Cheddar Disco**, a nightclub world in VRChat. The world reads this repository while it runs: a new poster here hangs in the club within half an hour, without a new upload of the world.
 
-| Bestand | Waar het hangt |
+| File | What it does |
 |---|---|
-| `poster1.jpg`, `poster2.jpg`, `poster3.jpg` | aan de ingang, van de deur naar binnen toe |
-| `poster4.jpg`, `poster5.jpg` | in de VIP boven, boven de vijver (links, rechts) |
-| `posters.txt` | welke VRChat-groep opent als je op de poster klikt |
-| `lineup.txt` | het bord **TONIGHT** aan de ingang: wie er draait |
+| `poster1.jpg` to `poster8.jpg` | the posters. They take turns in the three frames at the entrance and the two above the pond in the VIP. Eight is the most, and Quest shows the first six |
+| `posters.txt` | the VRChat group that opens when you click a poster |
+| `lineup.txt` | the board **TONIGHT** at the entrance: who is playing |
 
-## Een poster vervangen
+## Replace or add a poster
 
-1. Maak de poster staand, 1024 x 1448 pixels, als jpg. Nooit groter dan 2048 pixels.
-2. Geef hem exact dezelfde naam, bijvoorbeeld `poster2.jpg`.
-3. Kies hier **Add file > Upload files**, sleep hem erin en klik op **Commit changes**.
+1. Make the poster upright, 1024 x 1448 pixels, as a jpg. Never larger than 2048 pixels.
+2. To replace one, give it exactly the same name, such as `poster2.jpg`. To add one, use the next number, such as `poster6.jpg`.
+3. Choose **Add file > Upload files**, drop it in and click **Commit changes**.
 
-## Een groep koppelen
+## Link a group
 
-`posters.txt` heeft vijf regels: regel 1 hoort bij poster 1, regel 2 bij poster 2, enzovoort.
+In `posters.txt`, line 1 belongs to poster 1, line 2 to poster 2, and so on.
 
-- Zet er het ID van de groep (`grp_...`). Je vindt het in het adres van de groepspagina op vrchat.com.
-- Zet een streepje als er geen groep is. Dan kun je op die poster niet klikken.
+- Write the ID of the group (`grp_...`). You find it in the address of the group's page on vrchat.com. A name may follow it: `grp_... Friday Crew`.
+- Write a dash if there is no group. That poster cannot be clicked.
 
-## De line-up aanpassen
+## Change the line-up
 
-Open `lineup.txt`, klik op het potlood, pas de regels aan en klik op **Commit changes**.
+Open `lineup.txt`, click the pencil, change the lines and click **Commit changes**.
 
-- Eén regel per dj, zoals je het wil lezen, bijvoorbeeld `FRI 22:00  DJ NAME`. Hoogstens zes regels van hoogstens 38 tekens.
-- Een regel die met `#` begint is een notitie voor jezelf en komt niet op het bord.
-- Een regel die met `grp_` begint is de groep die de knop **JOIN OUR GROUP** opent.
+- One line per DJ, written the way you want to read it, such as `FRI 22:00  DJ NAME`. Six lines at most, 38 characters each.
+- A line that starts with `#` is a note for yourself and is not shown.
+- A line that starts with `grp_` is the group that the button **JOIN OUR GROUP** opens.
 
-## Let op
+## Please note
 
-Deze repo is openbaar: iedereen kan zien wat erin staat. Zet hier alleen posters die van jou zijn, of waarvoor de groep toestemming gaf.
+This repository is public: everybody can see what is in it. Only add posters that are yours, or that the group gave permission for.
