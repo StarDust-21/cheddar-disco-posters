@@ -1,0 +1,7 @@
+# The guest DJs of Cheddar Disco. The world reads this file every half hour.
+# One line per guest DJ: the last day, then the name in VRChat, letter for letter.
+#     2027-01-31 Their VRChat Name
+# The last day runs until noon (UTC) of the day after: a night that goes past midnight stays whole.
+# Without a day in front, somebody stays a guest DJ until you take the line away.
+# A line that starts with # is a note for yourself and counts for nothing.
+# This file is public: only names from VRChat here, never real names.
